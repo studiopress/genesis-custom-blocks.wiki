@@ -4,4 +4,5 @@
 1. [Draft](https://github.com/studiopress/genesis-custom-blocks/releases/new) a new release.
 1. Publish that release.
 1. Wait for CI/CD to deploy to [wp.org svn](https://plugins.svn.wordpress.org/genesis-custom-blocks/).
+1. [Release](https://github.com/studiopress/genesis-custom-blocks-pro/wiki/Releasing) Genesis Custom Blocks Pro. It will [automatically](https://github.com/studiopress/genesis-custom-blocks-pro/pull/91) get the latest GCB free.
 
