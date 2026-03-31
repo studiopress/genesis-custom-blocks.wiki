@@ -2,7 +2,7 @@
 1. Create a branch `release/x.x.x` off `develop`.
 1. Bump the plugin version.
 1. Open a PR to `develop`. CI/CD will fail if the version isn't bumped in the right places. (If you have already merged version bumps to develop, you can skip steps 1-3.)
-1. [Draft](https://github.com/studiopress/genesis-custom-blocks/releases/new) a new release tagged as x.y.z.
+1. [Draft](https://github.com/studiopress/genesis-custom-blocks/releases/new) a new release, tagging the commit you want to release as x.y.z.
 1. Publish that release.
 1. Wait for CI/CD to deploy to [wp.org svn](https://plugins.svn.wordpress.org/genesis-custom-blocks/).
 1. You will need to log in at https://wordpress.org/plugins/genesis-custom-blocks (talk to your team for access if needed), click the "This plugin has a pending release that requires confirmation" banner on the plugin page, and approve the release.
