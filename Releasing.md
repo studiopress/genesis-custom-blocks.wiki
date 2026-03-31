@@ -1,4 +1,4 @@
-## Release the WP.org plugin version
+## Release the WP.org plugin version (updates from WP.org, deployed using SVN)
 1. Create a branch `release/x.x.x` off `develop`.
 1. Bump the plugin version.
 1. Open a PR to `develop`, and CI/CD will fail if the version isn't bumped in the right places.
