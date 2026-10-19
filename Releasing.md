@@ -4,7 +4,7 @@
 1. Open a PR to `develop`. CI/CD will fail if the version isn't bumped in the right places. (If you have already merged version bumps to develop, you can skip steps 1-3.)
 1. [Draft](https://github.com/studiopress/genesis-custom-blocks/releases/new) a new release, tagging the commit you want to release in the 1.2.3 format.
 1. Publish that release.
-1. Wait for CI/CD to deploy to [wp.org svn](https://plugins.svn.wordpress.org/genesis-custom-blocks/).
+1. Approve the release step in Circle CI and wait for CI/CD to deploy to [wp.org svn](https://plugins.svn.wordpress.org/genesis-custom-blocks/).
 1. You will need to log in at https://wordpress.org/plugins/genesis-custom-blocks (talk to your team for access if needed), click the "This plugin has a pending release that requires confirmation" banner on the plugin page, and approve the release.
 
 
