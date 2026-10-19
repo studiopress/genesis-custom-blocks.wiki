@@ -10,7 +10,7 @@
 
 ## Release the WPE plugin version (updates from WPE servers)
 1. Download the WPE zip and the `info.json` files created under the CircleCI 'zip' artifacts tab for the tagged release commit. Important to use the zip from the WPE folder, not the WP.org one (which is for testing purposes only).
-1. Use the "Internal Plugin Release" pipeline in #wpe-wordpress-plugins in WPE Slack.
+1. Use the guide in #wpe-wordpress-plugins in WPE Slack to [release internally](https://wpengine.slack.com/archives/C07PNT83XR9/p1791390617181649).
 
 ## Release Genesis Custom Blocks Pro
 1. [See release notes](https://github.com/studiopress/genesis-custom-blocks-pro/wiki/Releasing) for Genesis Custom Blocks Pro. It will [automatically](https://github.com/studiopress/genesis-custom-blocks-pro/pull/91) pull in the latest GCB free version from WP.org once that is live.
